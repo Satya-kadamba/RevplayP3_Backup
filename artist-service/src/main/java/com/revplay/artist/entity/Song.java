@@ -26,7 +26,7 @@ public class Song {
     private String genre;
 
     @Lob
-    @Column(nullable = false, columnDefinition = "CLOB")
+    @Column(nullable = false, columnDefinition = "LONGTEXT")
     private String fileUrl;
 
     private String coverImageUrl;

@@ -4,6 +4,11 @@ server:
 spring:
   application:
     name: discovery-server
+  config:
+    import: optional:configserver:http://localhost:8888
+  cloud:
+    config:
+      fail-fast: false
 
 eureka:
   instance:
